@@ -1,35 +1,42 @@
-# Invoice Generator - ReactJs
+# Invoice Generator
 
-![React](https://img.shields.io/badge/React-18181b?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+A browser-based React application for creating, previewing, downloading, and printing invoices.
 
-An Invoice Generator project built with React and TailwindCSS. Add items, quantity, prices, tax rates and discounts. Download Generated Invoices as PDFs to your device and print out. Use [html-to-image](https://github.com/bubkoo/html-to-image) to capture the data from modal and convert it from canvas to pdf with [jsPDF](https://github.com/parallax/jsPDF).
+[Open the live app](https://bill-generator-umber.vercel.app)
 
-### Live Demo
+## Features
 
-<a hfef="bill-generator-umber.vercel.app"/>
+- Add invoice and client details
+- Create line items with quantities and prices
+- Apply tax rates and discounts
+- Preview the completed invoice
+- Export the invoice as a PDF
+- Print directly from the browser
 
-### Screenshots
+## Built with
 
-<img src="https://imgur.com/rjisRPZ.jpg" style="max-width: 100px; width: 100%; height: auto;">
-<img src="https://imgur.com/vuiKcrK.jpg" style="max-width: 100px;width: 100%; height: auto;">
-<img src="https://imgur.com/bXNiAHT.jpg" style="max-width: 100px;width: 100%; height: auto;">
+- React 17 and Create React App
+- Tailwind CSS and Headless UI
+- `html-to-image` for rendering the invoice preview
+- jsPDF for PDF export
 
-### Tools
+## Run locally
 
-- React
-- Tailwind CSS
-- Headless UI
-- Html-to-image
-- jsPDF
-
-### Instalation
-
-```
-git clone https://github.com/hourmeng12/invoice-generator
-
+```bash
+git clone https://github.com/AyushUprety/invoice-generator.git
+cd invoice-generator
 npm install
-
-npm start / npm run build
+npm start
 ```
 
+The development server opens at [http://localhost:3000](http://localhost:3000).
+
+## Production build
+
+```bash
+npm run build
+```
+
+## Data handling
+
+Invoice data is entered and processed in the browser. The current application does not provide server-side storage, user accounts, or invoice history.
